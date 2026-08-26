@@ -1,0 +1,18 @@
+services:
+  oracle:
+    image: gvenzl/oracle-xe
+    container_name: oracle-lab
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "1521:1521"
+      - "8080:8080"
+    volumes:
+      - ../../data/oracle:/opt/oracle/oradata
+    networks:
+      - motores-bd-lab-network
+
+networks:
+  motores-bd-lab-network:
+    external: true
