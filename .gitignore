@@ -1,0 +1,8 @@
+# Datos de las bases de datos (pesados, no deben ir al repo)
+data/
+
+# Archivos de variables de entorno (contienen contraseñas)
+.env
+
+# Archivos de sistema
+.DS_Store
